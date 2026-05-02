@@ -1,0 +1,302 @@
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1200px;
+    margin: 0 auto;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+/* style for list items */
+.list{
+    display: flex;
+    align-items: center;
+}
+.navbar .list ul{
+    display: flex;
+}
+/* style for li  */
+.navbar .list ul li{
+list-style-type: none;
+    margin-right: 20px;
+}
+.navbar .list ul li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bolder;
+}
+/* style for navigation buttons */
+.navbar .list button{
+    background-color: orange;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.navbar .list button:hover{
+    background-color: darkorange;
+}
+/* style for banner */
+.banner{
+    
+    padding: 50px 0;
+}
+.banner .container{
+    display: flex;
+    align-items: center;
+}
+.banner .content{
+    flex: 1;
+}
+.banner .image{
+    flex: 1;
+}
+.banner .image img{
+    width: 100%;
+    height: auto;
+}
+/* style for banner button */
+.banner .content button{
+    background-color: orange;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.banner .content button:hover{
+    background-color: darkorange;
+}
+/* style for services */
+.services{
+    padding: 50px 0;
+}
+.services .container{
+    text-align: center;
+}
+/* style for service cards */
+.service-cards{
+    padding: 50px 0;
+}
+.service-cards .container{
+    display: flex;
+    justify-content: space-between;
+}
+.service-cards .card{
+    width: 30%;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+/* style for service card image same size */
+.service-cards .card img{
+    width: 320px;
+    height: 270px;
+}
+.service-cards .card h3{
+    margin-top: 20px;
+    font-size: 1.5em;
+}
+.service-cards .card p{
+    margin-top: 10px;
+    color: #666;
+}
+/* style for service card hover effect */
+.service-cards .card:hover{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+/* style for top destinations */
+.top-destinations{
+    padding: 50px 0;
+}
+.top-destinations .container{
+    text-align: center;
+}
+.top-destinations .container h2{
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+/* style for destination cards image */
+.card-container {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  justify-content: center;
+}
+
+.travel-card {
+  width: 300px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.travel-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px 25px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.location {
+  font-size: 1.1rem;
+  color: #5e6282;
+  margin: 0;
+}
+
+.price {
+  font-weight: bold;
+  color: #5e6282;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #5e6282;
+  font-size: 0.9rem;
+}
+
+.duration-icon {
+  transform: rotate(-45deg);
+  font-size: 0.8rem;
+}
+
+/* subscribe section */
+.subscribe {
+    padding: 50px 0;
+    background-color: #f9f9f9;
+}
+.subscribe .container {
+    text-align: center;
+}
+.subscribe h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.subscribe input[type="email"] {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+.subscribe button {
+    background-color: orange;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.subscribe button:hover {
+    background-color: darkorange;
+}
+/* add icon on subscribe button  and input */
+.subscribe button::before {
+    content: "➤";
+    margin-right: 5px;
+}
+.subscribe input[type="email"]::before {
+    content: "✉️";
+    margin-right: 5px;
+}
+
+/* style for footer-content */
+.footer .footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    text-align: center;
+}
+/* style for footer-section logo-brand */
+
+.footer .logo-brand {
+    text-align: center;
+}
+.footer .logo-brand img {
+    width: 150px;
+    height: auto;
+}
+.footer .logo-brand p {
+    margin-top: 10px;
+    color: #666;
+    font-size: 0.9em;
+}
+/* footer-section navigation-links */
+.footer .navigation-links {
+    text-align: center;
+}
+.footer .navigation-links h3 {
+    margin-bottom: 10px;
+}
+.footer .navigation-links ul {
+    list-style: none;
+    padding: 0;
+}
+.footer .navigation-links li {
+    margin-bottom: 5px;
+}
+.footer .navigation-links a {
+    color: #666;
+    text-decoration: none;
+}
+.footer .navigation-links a:hover {
+    color: #333;
+}
+/* footer-section social-media */
+.footer .social-media {
+    text-align: center;
+}
+.footer .social-media h3 {
+    margin-bottom: 10px;
+}
+.footer .social-media ul {
+    list-style: none;
+    padding: 0;
+}
+.footer .social-media li {
+    margin-bottom: 5px;
+}
+.footer .social-media a {
+    color: #666;
+    text-decoration: none;
+}
+.footer .social-media a:hover {
+    color: #333;
+}
+/* footer-section app-downloads */
+.footer .app-downloads {
+    text-align: center;
+}
+.footer .app-downloads h3 {
+    margin-bottom: 10px;
+}
+.footer .app-downloads ul {
+    list-style: none;
+    padding: 0;
+}
+.footer .app-downloads li {
+    margin-bottom: 5px;
+}
